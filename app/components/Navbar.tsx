@@ -13,9 +13,17 @@ const Navbar = () => {
         aria-label="Primary"
       >
         <div className="flex w-full items-center justify-between sm:flex-1 sm:justify-start">
-          <Link href="/" className="font-semibold text-xl">
-            CB Photography
-          </Link>
+          <div className="flex gap-2 items-center">
+            <img
+              src="/cb-logo.png"
+              alt="CB Photography Logo"
+              className="w-10 h-10"
+            />
+            <Link href="/" className="font-semibold text-xl">
+              CB Photography
+            </Link>
+          </div>
+
           <button
             type="button"
             className="btn btn-ghost btn-square sm:hidden hover:bg-transparent active:bg-transparent focus:bg-transparent"

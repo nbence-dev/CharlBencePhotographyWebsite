@@ -46,14 +46,22 @@ const ContactForm = () => {
   };
 
   return (
-    <div className="flex justify-center items-center bg-[url('/background-contact.jpg')] bg-cover bg-center min-h-screen ">
+    <div className="flex justify-center items-center bg-[url('/background-contact.jpg')] bg-cover bg-center min-h-screen p-4">
       <form onSubmit={handleSubmit}>
-        <fieldset className="fieldset bg-base-100 border-base-300 w-full max-w-md border p-4 gap-10">
+        <fieldset className="fieldset bg-base-100 border-base-300 w-full max-w-md sm:max-w-lg lg:max-w-2xl border p-4 sm:p-6 lg:p-8 gap-10">
           <div>
-            <label className="label">Name</label>
+            <h1 className="text-center uppercase text-sm lg:text-lg text-[var(--font-color)]">
+              Get In Touch
+            </h1>
+          </div>
+
+          <div>
+            <label className="label text-[var(--font-color)] text-sm sm:text-base lg:text-lg">
+              Name
+            </label>
             <input
               type="text"
-              className="input w-full"
+              className="input w-full text-sm sm:text-base lg:text-lg"
               value={name}
               onChange={(e) => setName(e.target.value)}
               required
@@ -61,10 +69,12 @@ const ContactForm = () => {
           </div>
 
           <div>
-            <label className="label">Email Address</label>
+            <label className="label text-sm sm:text-base lg:text-lg">
+              Email Address
+            </label>
             <input
               type="email"
-              className="input w-full"
+              className="input w-full text-sm sm:text-base lg:text-lg"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
@@ -72,9 +82,11 @@ const ContactForm = () => {
           </div>
 
           <div>
-            <label className="label">Message</label>
+            <label className="label text-sm sm:text-base lg:text-lg">
+              Message
+            </label>
             <textarea
-              className="textarea w-full"
+              className="textarea w-full text-sm sm:text-base lg:text-lg"
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               required
@@ -84,7 +96,7 @@ const ContactForm = () => {
           <div>
             <button
               type="submit"
-              className="rounded-md py-4 border border-button-bg hover:border-button-hover hover:bg-button-hover w-full text-button-bg hover:text-white transition"
+              className="rounded-md py-4 sm:py-5 lg:py-6 border border-button-bg hover:border-button-hover hover:bg-button-hover w-full text-button-bg hover:text-white transition text-sm sm:text-base lg:text-lg"
               disabled={status === "sending"}
             >
               {status === "sending" ? "Sending..." : "Send"}
