@@ -1,7 +1,7 @@
 import React from "react";
 const Footer = () => {
   return (
-    <footer className="footer footer-vertical sm:footer-horizontal bg-neutral text-neutral-content p-8 sm:p-10 w-full gap-6">
+    <footer className="footer footer-vertical sm:footer-horizontal bg-[var(--off-white)] text-[var(--font-color)] p-8 sm:p-10 w-full gap-6">
       <aside>
         <svg
           width="50"

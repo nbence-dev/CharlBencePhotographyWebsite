@@ -12,7 +12,7 @@ export async function POST(request: Request) {
       subject: `CB Photography Form Submission from ${name}`,
       html: `<h1>New message from ${name}</h1><p><strong>From:</strong> ${email}</p><p><strong>Message:</strong></p><p>${message}</p>`,
     });
-    return NextResponse.json({ data: data });
+    return NextResponse.json({ success: true });
   } catch (err) {
     return NextResponse.json({ err }, { status: 500 });
   }

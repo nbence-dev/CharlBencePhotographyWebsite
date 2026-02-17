@@ -46,7 +46,7 @@ const ContactForm = () => {
   };
 
   return (
-    <div className="flex justify-center items-center mt-20">
+    <div className="flex justify-center items-center bg-[url('/background-contact.jpg')] bg-cover bg-center min-h-screen ">
       <form onSubmit={handleSubmit}>
         <fieldset className="fieldset bg-base-100 border-base-300 w-full max-w-md border p-4 gap-10">
           <div>
@@ -84,7 +84,7 @@ const ContactForm = () => {
           <div>
             <button
               type="submit"
-              className="btn btn-neutral w-full"
+              className="rounded-md py-4 border border-button-bg hover:border-button-hover hover:bg-button-hover w-full text-button-bg hover:text-white transition"
               disabled={status === "sending"}
             >
               {status === "sending" ? "Sending..." : "Send"}

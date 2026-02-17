@@ -9,7 +9,7 @@ const Navbar = () => {
   return (
     <header>
       <nav
-        className="navbar bg-base-100 shadow-sm w-full flex-col sm:flex-row items-start sm:items-center gap-2 fixed top-0 z-50"
+        className="navbar bg-[var(--off-white)] text-[var(--font-color)] shadow-sm w-full flex-col sm:flex-row items-start sm:items-center gap-2 fixed top-0 z-50"
         aria-label="Primary"
       >
         <div className="flex w-full items-center justify-between sm:flex-1 sm:justify-start">
@@ -49,7 +49,7 @@ const Navbar = () => {
         <div
           className={`flex-none w-full sm:w-auto ${isOpen ? "block" : "hidden sm:block"}`}
         >
-          <ul className="menu menu-vertical sm:menu-horizontal px-1 text-base sm:text-lg gap-1 sm:gap-0 [&>li>a]:hover:bg-transparent [&>li>a]:active:bg-transparent [&>li>a]:focus:bg-transparent [&>li>a]:active:text-[#D3D3D3]">
+          <ul className="menu menu-vertical sm:menu-horizontal px-1 text-base sm:text-lg gap-1 sm:gap-0 [&>li>a]:hover:bg-transparent [&>li>a]:active:bg-transparent [&>li>a]:focus:bg-transparent [&>li>a]:active:text-[#D3D3D3] transition-colors [&>li>a]:hover:text-[#D3D3D3] transform duration-200 ease-in-out">
             <li>
               <Link href="/portfolio">Gallery</Link>
             </li>

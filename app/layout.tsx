@@ -27,10 +27,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-theme="light">
-      <body className={`${poppins.variable} ${geistMono.variable} antialiased`}>
+      <body
+        className={`${poppins.variable} ${geistMono.variable} antialiased text-[var(--font-color)] bg-[var(--background)]`}
+      >
         <Navbar />
-
-        {children}
+        <main className="">{children}</main>
         <Footer />
       </body>
     </html>
